@@ -1,0 +1,2595 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Колекційні та рідкісні сорти винограду від Геннадія. Купити елітні саджанці винограду з доставкою по Україні">
+    <meta name="keywords" content="виноград, саджанці, кишмиш, колекційні сорти, рідкісні сорти, виноградник">
+    <title>Геннадій Виноград — Колекційні та рідкісні сорти винограду</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+                        url('https://i.postimg.cc/pr6p2WLx/krasnyi-vinograd-na-vinogradnike-(1).jpg') no-repeat center center fixed;
+            background-size: cover;
+            color: #333;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        /* Маленькая кнопка YouTube слева */
+        .youtube-button {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background: linear-gradient(135deg, #FF0000 0%, #CC0000 100%);
+            padding: 12px 25px;
+            border-radius: 50px;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: clamp(0.9em, 2vw, 1.1em);
+            box-shadow: 0 4px 15px rgba(255,0,0,0.4);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            z-index: 999;
+            backdrop-filter: blur(5px);
+            border: 2px solid rgba(255,255,255,0.3);
+        }
+
+        .youtube-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255,0,0,0.6);
+            border-color: white;
+        }
+
+        /* Языковой переключатель по центру в шапке */
+        .language-switcher {
+            position: absolute;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 5px;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 5px;
+            border-radius: 20px;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            z-index: 1002;
+        }
+
+        .lang-btn {
+            background: rgba(255, 255, 255, 0.3);
+            border: none;
+            padding: 6px 12px;
+            border-radius: 15px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            color: white;
+            font-size: 0.8em;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+        }
+
+        .lang-btn.active {
+            background: rgba(74, 124, 89, 0.8);
+            color: white;
+        }
+
+        .lang-btn:hover:not(.active) {
+            background: rgba(255, 255, 255, 0.4);
+        }
+
+        header {
+            background: rgba(0,0,0,0.4);
+            color: white;
+            text-align: center;
+            padding: 120px 20px 80px;
+            position: relative;
+            margin-bottom: 40px;
+        }
+
+        h1 { 
+            font-size: clamp(2.5em, 5vw, 3.5em); 
+            margin: 0; 
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+            color: white;
+        }
+
+        .slogan { 
+            font-size: clamp(1.2em, 3vw, 1.8em); 
+            margin: 20px 0; 
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+            opacity: 0.95;
+        }
+
+        .contact-buttons {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            z-index: 2;
+        }
+
+        .viber-header {
+            background: linear-gradient(135deg, #7360F2 0%, #8B7AF3 100%);
+            padding: 12px 25px;
+            border-radius: 50px;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: clamp(0.9em, 2vw, 1.1em);
+            box-shadow: 0 4px 15px rgba(115,96,242,0.4);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .viber-header:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(115,96,242,0.6);
+            border-color: white;
+        }
+
+        .viber-header img { 
+            width: 28px; 
+            height: 28px; 
+        }
+
+        /* Корзина - компактная версия */
+        #cart-container {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.98);
+            padding: 20px;
+            border-radius: 15px;
+            color: #333;
+            width: 380px;
+            max-width: 90vw;
+            z-index: 1000;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.25);
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(115, 96, 242, 0.3);
+            display: none;
+            opacity: 0;
+            transform: translateY(-10px);
+            transition: opacity 0.3s ease, transform 0.3s ease;
+        }
+
+        #cart-container.show {
+            display: block;
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        #cart h3 { 
+            margin-top:0; 
+            font-size:1.3em; 
+            color: #4a7c59;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+
+        #cart-items {
+            max-height: 300px;
+            overflow-y: auto;
+            margin: 15px 0;
+            font-size: 0.95em;
+        }
+
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(74,124,89,0.2);
+        }
+
+        .cart-item:last-child { border-bottom: none; }
+
+        .cart-item-info {
+            flex: 1;
+        }
+
+        .cart-item-controls {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .quantity-btn {
+            background: #4a7c59;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 28px;
+            height: 28px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 1em;
+            transition: all 0.2s;
+        }
+
+        .quantity-btn:hover {
+            background: #3a6b49;
+            transform: scale(1.1);
+        }
+
+        .remove-item {
+            background: #e74c3c;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 28px;
+            height: 28px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 0.9em;
+            transition: all 0.2s;
+        }
+
+        .remove-item:hover {
+            background: #c0392b;
+            transform: scale(1.1);
+        }
+
+        #cart-total { 
+            font-weight:bold; 
+            margin: 20px 0 10px; 
+            font-size: 1.3em; 
+            color: #4a7c59;
+            text-align: right;
+            padding-top: 15px;
+            border-top: 2px solid #4a7c59;
+        }
+
+        /* Кнопка Viber в корзине */
+        #cart-viber-btn {
+            background: linear-gradient(135deg, #7360F2 0%, #8B7AF3 100%);
+            color: white;
+            padding: 16px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            width: 100%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+            box-shadow: 0 4px 15px rgba(115,96,242,0.3);
+        }
+
+        #cart-viber-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(115,96,242,0.5);
+        }
+
+        #cart-viber-btn:disabled {
+            background: #cccccc;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+
+        /* Кнопка корзины - только иконка с количеством */
+        .cart-toggle {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: rgba(74, 124, 89, 0.95);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8em;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+            z-index: 1001;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 3px solid white;
+            backdrop-filter: blur(5px);
+        }
+
+        .cart-toggle:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+            background: rgba(74, 124, 89, 1);
+        }
+
+        #cart-count {
+            position: absolute;
+            top: -5px;
+            right: -5px;
+            background: #e74c3c;
+            color: white;
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9em;
+            font-weight: bold;
+            border: 3px solid white;
+        }
+
+        .products-section {
+            background: white;
+            margin: 40px auto;
+            padding: 40px 20px 80px;
+            max-width: 1400px;
+            border-radius: 30px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+            position: relative;
+        }
+
+        h2 {
+            text-align: center;
+            color: #4a7c59;
+            font-size: clamp(2em, 4vw, 2.8em);
+            margin-bottom: 50px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(90deg, #4a7c59, #8B7AF3);
+            border-radius: 2px;
+        }
+
+        .filters {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 10px 25px;
+            background: #f8f9fa;
+            border: 2px solid #4a7c59;
+            border-radius: 50px;
+            color: #4a7c59;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .filter-btn:hover, .filter-btn.active {
+            background: #4a7c59;
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(74,124,89,0.3);
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .product {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+            text-align: center;
+            transition: all 0.4s ease;
+            position: relative;
+            border: 1px solid #f0f0f0;
+        }
+
+        .product:hover { 
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        /* ГАЛЕРЕЯ ДЛЯ ТОВАРА */
+        .product-gallery {
+            position: relative;
+            width: 100%;
+            height: 250px;
+            overflow: hidden;
+        }
+
+        .product-gallery img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            top: 0;
+            left: 0;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            cursor: pointer;
+        }
+
+        .product-gallery img.active {
+            opacity: 1;
+        }
+
+        .gallery-controls {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin: 10px 0;
+        }
+
+        .gallery-btn {
+            background: rgba(74, 124, 89, 0.3);
+            border: none;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            cursor: pointer;
+            padding: 0;
+            font-size: 0;
+            transition: all 0.3s ease;
+        }
+
+        .gallery-btn.active {
+            background: #4a7c59;
+            transform: scale(1.2);
+        }
+
+        .gallery-btn:hover {
+            background: rgba(74, 124, 89, 0.7);
+        }
+
+        .gallery-fullscreen-btn {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            cursor: pointer;
+            font-size: 1.2em;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10;
+            transition: all 0.3s ease;
+        }
+
+        .gallery-fullscreen-btn:hover {
+            background: rgba(0, 0, 0, 0.8);
+            transform: scale(1.1);
+        }
+
+        .product h3 { 
+            color:#4a7c59; 
+            padding:20px 15px 10px; 
+            margin:0; 
+            font-size:1.4em; 
+            min-height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .product p { 
+            padding:0 15px 20px; 
+            font-size:0.95em;
+            color: #666;
+            min-height: 80px;
+        }
+
+        .product-price {
+            font-size: 1.6em;
+            color: #4a7c59;
+            font-weight: bold;
+            margin: 10px 0;
+            display: block;
+        }
+
+        .product-actions {
+            display: flex;
+            gap: 10px;
+            padding: 0 15px 20px;
+        }
+
+        .product button.add-to-cart {
+            flex: 1;
+            background: linear-gradient(135deg, #4a7c59 0%, #5a8c69 100%);
+            color:white;
+            padding:14px;
+            border:none;
+            cursor:pointer;
+            font-weight:bold;
+            border-radius:10px;
+            transition: all 0.3s ease;
+            font-size: 1em;
+        }
+
+        .product button.add-to-cart:hover {
+            background: linear-gradient(135deg, #3a6b49 0%, #4a7c59 100%);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(74,124,89,0.3);
+        }
+
+        .product button.info-btn {
+            background: #f8f9fa;
+            color: #4a7c59;
+            border: 2px solid #4a7c59;
+            padding: 14px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .product button.info-btn:hover {
+            background: #4a7c59;
+            color: white;
+        }
+
+        .product-description {
+            display: none;
+            padding: 20px;
+            text-align: left;
+            background-color: #f8f9fa;
+            border-radius: 15px;
+            margin: 15px;
+            border-left: 4px solid #4a7c59;
+        }
+
+        .product-description h4 {
+            color: #4a7c59;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+
+        .product-description ul {
+            padding-left: 20px;
+            margin: 10px 0;
+        }
+
+        .product-description li {
+            margin-bottom: 8px;
+        }
+
+        /* Стили для Viber инструкции */
+        #viber-help-panel {
+            background: linear-gradient(135deg, #F8F9FA 0%, #E9ECEF 100%);
+            border-radius: 15px;
+            padding: 25px;
+            margin: 40px 0 30px;
+            border: 2px solid #7360F2;
+            position: relative;
+        }
+
+        #viber-help-panel h3 {
+            position: absolute;
+            top: -20px;
+            left: 20px;
+            background: #7360F2;
+            color: white;
+            padding: 10px 25px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 18px;
+            margin: 0;
+        }
+
+        .instruction-step {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .step-number {
+            background: #7360F2;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 20px;
+            font-weight: bold;
+            font-size: 20px;
+            flex-shrink: 0;
+        }
+
+        .step-content {
+            flex: 1;
+        }
+
+        /* Большая кнопка Viber */
+        #viber-order-btn {
+            position: relative;
+            background: linear-gradient(135deg, #7360F2 0%, #5A4FCF 100%);
+            color: white;
+            border: none;
+            border-radius: 15px;
+            padding: 25px 30px;
+            font-size: 22px;
+            font-weight: bold;
+            width: 100%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            box-shadow: 0 10px 30px rgba(115, 96, 242, 0.4);
+            transition: all 0.3s ease;
+            margin: 30px 0;
+        }
+
+        #viber-order-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(115, 96, 242, 0.6);
+        }
+
+        #viber-order-btn .pulse {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            width: 12px;
+            height: 12px;
+            background: #00FF00;
+            border-radius: 50%;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(0, 255, 0, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(0, 255, 0, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(0, 255, 0, 0); }
+        }
+
+        footer {
+            background: linear-gradient(135deg, #4a7c59 0%, #3a6b49 100%);
+            color:white;
+            text-align:center;
+            padding:50px 20px;
+            margin-top:50px;
+            font-size:1.1em;
+        }
+
+        .notification {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #4a7c59;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            z-index: 1001;
+            animation: slideInRight 0.5s ease, fadeOut 0.5s ease 2.5s forwards;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Модальное окно для инструкций Viber */
+        .viber-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.85);
+            z-index: 2000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .viber-modal-content {
+            background: white;
+            border-radius: 20px;
+            max-width: 500px;
+            width: 100%;
+            position: relative;
+            animation: slideUp 0.4s ease;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+
+        .viber-modal-close {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: none;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: #666;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10;
+        }
+
+        .viber-modal-close:hover {
+            background: #f0f0f0;
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(100px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes fadeOut {
+            to {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Стили для формы заказа */
+        .order-form {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin: 20px 0;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            display: none;
+        }
+        
+        .order-form h3 {
+            color: #4a7c59;
+            margin-bottom: 20px;
+            text-align: center;
+            font-size: 1.5em;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #333;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            font-size: 16px;
+            transition: border-color 0.3s ease;
+            font-family: inherit;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: #4a7c59;
+            outline: none;
+        }
+        
+        .form-required {
+            color: #e74c3c;
+            margin-left: 3px;
+        }
+        
+        .form-buttons {
+            display: flex;
+            gap: 10px;
+            margin-top: 25px;
+        }
+        
+        .form-submit-btn {
+            flex: 1;
+            background: linear-gradient(135deg, #4a7c59 0%, #5a8c69 100%);
+            color: white;
+            padding: 16px;
+            border: none;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        
+        .form-submit-btn:hover {
+            background: linear-gradient(135deg, #3a6b49 0%, #4a7c59 100%);
+            transform: translateY(-2px);
+        }
+        
+        .form-cancel-btn {
+            flex: 1;
+            background: #f8f9fa;
+            color: #666;
+            padding: 16px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .form-cancel-btn:hover {
+            background: #e9ecef;
+        }
+        
+        .order-summary {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-left: 4px solid #4a7c59;
+        }
+        
+        .order-summary h4 {
+            color: #4a7c59;
+            margin-bottom: 10px;
+        }
+
+        /* Напоминание в корзине */
+        #cart-reminder {
+            background: #E8F5E9;
+            border-left: 4px solid #4CAF50;
+            padding: 12px 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+            font-size: 0.9em;
+            display: none;
+        }
+
+        /* Стили для модального окна подтверждения */
+        .success-modal-content {
+            padding: 30px;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .youtube-button {
+                top: 15px;
+                left: 15px;
+                padding: 10px 20px;
+                font-size: 0.9em;
+                z-index: 1003;
+            }
+            
+            .language-switcher {
+                top: 15px;
+                left: 50%;
+                transform: translateX(-50%);
+                z-index: 1002;
+            }
+            
+            .lang-btn {
+                padding: 5px 10px;
+                font-size: 0.75em;
+            }
+            
+            header {
+                padding: 100px 15px 60px;
+            }
+            
+            .contact-buttons {
+                position: static;
+                flex-direction: column;
+                align-items: center;
+                margin-bottom: 20px;
+                width: 100%;
+            }
+            
+            .viber-header {
+                width: 100%;
+                max-width: 300px;
+                justify-content: center;
+                margin-bottom: 10px;
+                font-size: 0.9em;
+                padding: 10px 20px;
+            }
+            
+            #cart-container {
+                position: fixed;
+                top: 80px;
+                right: 15px;
+                left: 15px;
+                width: auto;
+                max-width: none;
+                max-height: 70vh;
+                overflow-y: auto;
+                z-index: 1000;
+            }
+            
+            .cart-toggle {
+                top: 15px;
+                right: 15px;
+                width: 50px;
+                height: 50px;
+                font-size: 1.5em;
+                z-index: 1001;
+            }
+            
+            #cart-count {
+                width: 22px;
+                height: 22px;
+                font-size: 0.8em;
+            }
+            
+            #viber-order-btn {
+                padding: 20px;
+                font-size: 18px;
+                gap: 15px;
+            }
+            
+            .instruction-step {
+                flex-direction: column;
+                text-align: center;
+                gap: 10px;
+            }
+            
+            .step-number {
+                margin-right: 0;
+                margin-bottom: 10px;
+            }
+            
+            /* Стили для формы */
+            .order-form {
+                padding: 15px;
+            }
+            
+            .form-group {
+                margin-bottom: 15px;
+            }
+            
+            .form-group input,
+            .form-group select,
+            .form-group textarea {
+                padding: 12px;
+                font-size: 16px;
+                width: 100%;
+            }
+            
+            /* Модальное окно для мобильных */
+            .viber-modal-content {
+                padding: 20px;
+                margin: 20px;
+                max-height: 85vh;
+                overflow-y: auto;
+            }
+            
+            .order-summary {
+                font-size: 0.9em;
+                padding: 10px;
+            }
+            
+            .success-modal-content {
+                padding: 20px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .youtube-button {
+                padding: 8px 15px;
+                font-size: 0.8em;
+                gap: 5px;
+            }
+            
+            .products {
+                grid-template-columns: 1fr;
+            }
+            
+            .viber-modal-content {
+                padding: 15px;
+                margin: 10px;
+                max-height: 80vh;
+            }
+            
+            .product-gallery {
+                height: 200px;
+            }
+            
+            .success-modal-content {
+                padding: 15px;
+            }
+        }
+        
+        /* Дополнительные стили для iOS */
+        @supports (-webkit-touch-callout: none) {
+            input, select, textarea {
+                font-size: 16px !important;
+            }
+            
+            .cart-toggle, .youtube-button, .viber-header {
+                cursor: pointer;
+                -webkit-tap-highlight-color: transparent;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Маленькая фиксированная кнопка YouTube слева -->
+<a href="https://youtube.com/@gen_vin?si=Sv-_MztqFarN_qWV" target="_blank" class="youtube-button">
+    <i class="fab fa-youtube"></i>
+    <span class="lang" data-uk="YouTube канал" data-ru="YouTube канал">YouTube канал</span>
+</a>
+
+<header>
+    <div class="contact-buttons">
+        <a href="viber://chat?number=+380683672422" class="viber-header">
+            <i class="fab fa-viber"></i>
+            <span class="lang" data-uk="Замовити у Viber: 068 367 24 22" data-ru="Заказать в Viber: 068 367 24 22">Замовити у Viber: 068 367 24 22</span>
+        </a>
+    </div>
+    
+    <!-- Языковой переключатель по центру в шапке -->
+    <div class="language-switcher">
+        <button class="lang-btn active" onclick="changeLanguage('uk')">УКР</button>
+        <button class="lang-btn" onclick="changeLanguage('ru')">РУС</button>
+    </div>
+    
+    <h1 class="site-title">
+        <span class="lang" data-uk="Геннадій Виноград" data-ru="Геннадий Виноград">Геннадій Виноград</span>
+    </h1>
+    <p class="slogan lang" data-uk="Колекційні та рідкісні сорти винограду 💚" 
+       data-ru="Коллекционные и редкие сорта винограда 💚">
+       Колекційні та рідкісні сорти винограду 💚
+    </p>
+</header>
+
+<!-- Кнопка корзины (только иконка) -->
+<div class="cart-toggle" onclick="toggleCart()">
+    <i class="fas fa-shopping-cart"></i>
+    <span id="cart-count">0</span>
+</div>
+
+<!-- Корзина (скрыта по умолчанию) -->
+<div id="cart-container">
+    <div id="cart">
+        <h3><i class="fas fa-shopping-cart"></i> <span class="lang" data-uk="Ваш кошик" data-ru="Ваша корзина">Ваш кошик</span></h3>
+        <div id="cart-items"><span class="lang" data-uk="Поки що порожньо" data-ru="Пока пусто">Поки що порожньо</span></div>
+        <div id="cart-total"><span class="lang" data-uk="Сума:" data-ru="Сумма:">Сума:</span> 0 ₴</div>
+        
+        <!-- Кнопка Viber в корзине -->
+        <button id="cart-viber-btn" onclick="sendViberOrder()" disabled>
+            <i class="fab fa-viber"></i>
+            <span class="lang" data-uk="Надіслати у Viber" data-ru="Отправить в Viber">Надіслати у Viber</span>
+        </button>
+        
+        <!-- Напоминание в корзине -->
+        <div id="cart-reminder">
+            <strong><i class="fas fa-info-circle"></i> <span class="lang" data-uk="Нагадування:" data-ru="Напоминание:">Нагадування:</span></strong>
+            <p style="margin: 5px 0 0 0; color: #666;" class="lang" data-uk="Текст замовлення скопіюється автоматично. Просто відправте його у Viber чаті з Геннадієм." 
+               data-ru="Текст заказа скопируется автоматически. Просто отправьте его в Viber чате с Геннадием.">
+               Текст замовлення скопіюється автоматично. Просто відправте його у Viber чаті з Геннадієм.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- Товари на білому фоні -->
+<div class="products-section">
+    <div class="container">
+        <h2><span class="lang" data-uk="Мої сорти винограду" data-ru="Мои сорта винограда">Мої сорти винограду</span></h2>
+        
+        <div class="filters">
+            <button class="filter-btn active" onclick="filterProducts('all')">
+                <span class="lang" data-uk="Всі сорти" data-ru="Все сорта">Всі сорти</span>
+            </button>
+            <button class="filter-btn" onclick="filterProducts('new')">
+                <span class="lang" data-uk="Новинки" data-ru="Новинки">Новинки</span>
+            </button>
+        </div>
+        
+        <div class="products" id="products-container">
+
+            <!-- Кишмиш Шугра 48 -->
+            <div class="product" data-category="new">
+                <!-- Галерея с несколькими фото -->
+                <div class="product-gallery" data-gallery-id="shugra48">
+                    <!-- Основное фото -->
+                    <img src="https://i.postimg.cc/Jn71gSc0/midnight-beauty-seedless-black-grape-6843.jpg" 
+                         alt="Кишмиш Шугра 48" class="active" 
+                         onclick="openGallery('shugra48', 0)">
+                    <!-- Второе фото -->
+                    <img src="https://i.postimg.cc/C1ZFSktm/a0f4ae4b-6c18-470f-aed3-3797ecc3ed93.jpg" 
+                         alt="Кишмиш Шугра 48 фото 2" 
+                         onclick="openGallery('shugra48', 1)">
+                    <!-- Кнопка полноэкранного просмотра -->
+                    <button class="gallery-fullscreen-btn" onclick="openGallery('shugra48', 0)">
+                        <i class="fas fa-expand"></i>
+                    </button>
+                </div>
+                
+                <!-- Контролы галереи -->
+                <div class="gallery-controls">
+                    <button class="gallery-btn active" onclick="changePhoto('shugra48', 0)">●</button>
+                    <button class="gallery-btn" onclick="changePhoto('shugra48', 1)">●</button>
+                </div>
+                
+                <h3>Кишмиш Шугра 48 (Sugra 48 seedless)</h3>
+                <p class="lang" data-uk="Класичний чорний кишмиш преміум-класу. Еталон якості з натурально великими ягодами" 
+                   data-ru="Классический черный кишмиш премиум-класса. Эталон качества с натурально крупными ягодами">
+                   Класичний чорний кишмиш преміум-класу
+                </p>
+                <span class="product-price">2000 ₴</span>
+                
+                <div class="product-actions">
+                    <button class="info-btn" onclick="toggleDescription(this)">
+                        <i class="fas fa-info-circle"></i>
+                    </button>
+                    <button class="add-to-cart" onclick="addToCart('Кишмиш Шугра 48', 2000)">
+                        <i class="fas fa-cart-plus"></i> 
+                        <span class="lang" data-uk="Додати" data-ru="Добавить">Додати</span>
+                    </button>
+                </div>
+                
+                <div class="product-description">
+                    <h4 class="lang" data-uk="Характеристики сорту:" data-ru="Характеристики сорта:">Характеристики сорту:</h4>
+                    <ul>
+                        <li><strong class="lang" data-uk="Термін дозрівання:" data-ru="Срок созревания:">Термін дозрівання:</strong> 
+                            <span class="lang" data-uk="середньоранній (серпень–вересень)" data-ru="среднеранний (август–сентябрь)">середньоранній</span>
+                        </li>
+                        <li><strong class="lang" data-uk="Вага грона:" data-ru="Вес грозди:">Вага грона:</strong> 700–1200 г</li>
+                        <li><strong class="lang" data-uk="Вага ягоди:" data-ru="Вес ягоды:">Вага ягоди:</strong> 7–11 г</li>
+                        <li><strong class="lang" data-uk="Розмір ягоди:" data-ru="Размер ягоды:">Розмір ягоди:</strong> 22–28 мм</li>
+                        <li><strong class="lang" data-uk="Колір ягоди:" data-ru="Цвет ягоды:">Колір ягоди:</strong> 
+                            <span class="lang" data-uk="глибокий чорний" data-ru="глубокий черный">глибокий чорний</span>
+                        </li>
+                        <li><strong class="lang" data-uk="Смак:" data-ru="Вкус:">Смак:</strong> 
+                            <span class="lang" data-uk="нейтрально-солодкий, гармонійний, з легкими фруктовими нотками" data-ru="neutral-sweet, harmonious, with light fruity notes">нейтрально-солодкий, гармонійний</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Кишмиш Чорнобаївка -->
+            <div class="product" data-category="new">
+                <div class="product-gallery" data-gallery-id="chornobaivka">
+                    <img src="https://i.postimg.cc/Y0Mqy0tv/youtu-be-nlf-Ub0j7EWI.jpg" 
+                         alt="Кишмиш Чорнобаївка" class="active" 
+                         onclick="openGallery('chornobaivka', 0)">
+                    <button class="gallery-fullscreen-btn" onclick="openGallery('chornobaivka', 0)">
+                        <i class="fas fa-expand"></i>
+                    </button>
+                </div>
+                
+                <div class="gallery-controls">
+                    <button class="gallery-btn active" onclick="changePhoto('chornobaivka', 0)">●</button>
+                </div>
+                
+                <h3>Кишмиш Чорнобаївка</h3>
+                <p class="lang" data-uk="Символ стійкості та щедрості. Безнасінний сорт з великими гронами" 
+                   data-ru="Символ стойкости и щедрости. Бессемянный сорт с крупными гроздьями">
+                   Символ стійкості та щедрості. Безнасінний сорт з великими гронами
+                </p>
+                <span class="product-price">500 ₴</span>
+                
+                <div class="product-actions">
+                    <button class="info-btn" onclick="toggleDescription(this)">
+                        <i class="fas fa-info-circle"></i>
+                    </button>
+                    <button class="add-to-cart" onclick="addToCart('Кишмиш Чорнобаївка', 500)">
+                        <i class="fas fa-cart-plus"></i> 
+                        <span class="lang" data-uk="Додати" data-ru="Добавить">Додати</span>
+                    </button>
+                </div>
+                
+                <div class="product-description">
+                    <h4 class="lang" data-uk="Характеристики сорту:" data-ru="Характеристики сорта:">Характеристики сорту:</h4>
+                    <ul>
+                        <li><strong class="lang" data-uk="Термін дозрівання:" data-ru="Срок созревания:">Термін дозрівання:</strong> 
+                            <span class="lang" data-uk="ранній (серпень-вересень)" data-ru="ранний (август-сентябрь)">ранній (серпень-вересень)</span>
+                        </li>
+                        <li><strong class="lang" data-uk="Вага грона:" data-ru="Вес грозди:">Вага грона:</strong> 650–900 г</li>
+                        <li><strong class="lang" data-uk="Вага ягоди:" data-ru="Вес ягоды:">Вага ягоди:</strong> 10–14 г</li>
+                        <li><strong class="lang" data-uk="Колір ягоди:" data-ru="Цвет ягоды:">Колір ягоди:</strong> 
+                            <span class="lang" data-uk="темно-синій" data-ru="темно-синий">темно-синій</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Кишмиш Азак -->
+            <div class="product" data-category="new">
+                <div class="product-gallery" data-gallery-id="azak">
+                    <img src="https://i.postimg.cc/wvFxKvSp/vynohrad-kysh-mysh-tsymus-duzhe-ranniy-zhovtyy.jpg" 
+                         alt="Кишмиш Азак" class="active" 
+                         onclick="openGallery('azak', 0)">
+                    <button class="gallery-fullscreen-btn" onclick="openGallery('azak', 0)">
+                        <i class="fas fa-expand"></i>
+                    </button>
+                </div>
+                
+                <div class="gallery-controls">
+                    <button class="gallery-btn active" onclick="changePhoto('azak', 0)">●</button>
+                </div>
+                
+                <h3>Кишмиш Азак</h3>
+                <p class="lang" data-uk="Ранній білий кишмиш з хрусткою соковитістю та гармонійним смаком" 
+                   data-ru="Ранний белый кишмиш с хрустящей сочностью и гармоничным вкусом">
+                   Ранній білий кишмиш з хрусткою соковитістю та гармонійним смаком
+                </p>
+                <span class="product-price">500 ₴</span>
+                
+                <div class="product-actions">
+                    <button class="info-btn" onclick="toggleDescription(this)">
+                        <i class="fas fa-info-circle"></i>
+                    </button>
+                    <button class="add-to-cart" onclick="addToCart('Кишмиш Азак', 500)">
+                        <i class="fas fa-cart-plus"></i> 
+                        <span class="lang" data-uk="Додати" data-ru="Добавить">Додати</span>
+                    </button>
+                </div>
+                
+                <div class="product-description">
+                    <h4 class="lang" data-uk="Характеристики сорту:" data-ru="Характеристики сорта:">Характеристики сорту:</h4>
+                    <ul>
+                        <li><strong class="lang" data-uk="Термін дозрівання:" data-ru="Срок созревания:">Термін дозрівання:</strong> 
+                            <span class="lang" data-uk="дуже ранній (початок серпня)" data-ru="очень ранний (начало августа)">дуже ранній (початок серпня)</span>
+                        </li>
+                        <li><strong class="lang" data-uk="Вага грона:" data-ru="Вес грозди:">Вага грона:</strong> до 1000 г</li>
+                        <li><strong class="lang" data-uk="Розмір ягоди:" data-ru="Размер ягоды:">Розмір ягоди:</strong> 18–20 мм</li>
+                        <li><strong class="lang" data-uk="Колір ягоди:" data-ru="Цвет ягоды:">Колір ягоди:</strong> 
+                            <span class="lang" data-uk="янтарно-білий" data-ru="янтарно-белый">янтарно-білий</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Autumn King -->
+            <div class="product" data-category="">
+                <div class="product-gallery" data-gallery-id="autumnking">
+                    <img src="https://i.postimg.cc/HxsTQKzJ/autumn-king2-dbd2a2f5d5c92b152cb7ebe1b5b464f8.jpg" 
+                         alt="Autumn King" class="active" 
+                         onclick="openGallery('autumnking', 0)">
+                    <button class="gallery-fullscreen-btn" onclick="openGallery('autumnking', 0)">
+                        <i class="fas fa-expand"></i>
+                    </button>
+                </div>
+                
+                <div class="gallery-controls">
+                    <button class="gallery-btn active" onclick="changePhoto('autumnking', 0)">●</button>
+                </div>
+                
+                <h3>Autumn King (Ленд Крузер)</h3>
+                <p class="lang" data-uk="Пізній безнасінний сорт американської селекції з великими гронами" 
+                   data-ru="Поздний бессемянный сорт американской селекции с крупными гроздьями">
+                   Пізній безнасінний сорт американської селекції з великими гронами
+                </p>
+                <span class="product-price">250 ₴</span>
+                
+                <div class="product-actions">
+                    <button class="info-btn" onclick="toggleDescription(this)">
+                        <i class="fas fa-info-circle"></i>
+                    </button>
+                    <button class="add-to-cart" onclick="addToCart('Autumn King', 250)">
+                        <i class="fas fa-cart-plus"></i> 
+                        <span class="lang" data-uk="Додати" data-ru="Добавить">Додати</span>
+                    </button>
+                </div>
+                
+                <div class="product-description">
+                    <h4 class="lang" data-uk="Характеристики сорту:" data-ru="Характеристики сорта:">Характеристики сорту:</h4>
+                    <ul>
+                        <li><strong class="lang" data-uk="Термін дозрівання:" data-ru="Срок созревания:">Термін дозрівання:</strong> 
+                            <span class="lang" data-uk="пізній" data-ru="поздний">пізній</span>
+                        </li>
+                        <li><strong class="lang" data-uk="Походження:" data-ru="Происхождение:">Походження:</strong> 
+                            <span class="lang" data-uk="американська селекція" data-ru="американская селекция">американська селекція</span>
+                        </li>
+                        <li><strong class="lang" data-uk="Особливості:" data-ru="Особенности:">Особливості:</strong> 
+                            <span class="lang" data-uk="безнасінний, великі грона" data-ru="бессемянный, крупные гроздья">безнасінний, великі грона</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="product" data-category="new">
+    <div class="product-gallery" data-gallery-id="tatami">
+        <img src="https://i.postimg.cc/DwKRBHTW/fe62c7e6-30d3-427a-b0cf-bdf00b5aa7e9.jpg" 
+             alt="Виноград Татамі" class="active" onclick="openGallery('tatami', 0)">
+    </div>
+    
+    <div class="gallery-controls">
+        <button class="gallery-btn active" onclick="changePhoto('tatami', 0)">●</button>
+    </div>
+    
+    <h3>Татамі (Tatami)</h3>
+    <p class="lang" data-uk="Унікальний преміальний сорт з японським шармом" 
+       data-ru="Уникальный премиальный сорт с японским шармом">
+       Унікальний преміальний сорт з японським шармом
+    </p>
+    <span class="product-price">2200 ₴</span>
+    
+    <div class="product-actions">
+        <button class="info-btn" onclick="toggleDescription(this)">
+            <i class="fas fa-info-circle"></i>
+        </button>
+        <button class="add-to-cart" onclick="addToCart('Татамі (Tatami)', 2200)">
+            <i class="fas fa-cart-plus"></i> 
+            <span class="lang" data-uk="Додати" data-ru="Добавить">Додати</span>
+        </button>
+    </div>
+    
+    <div class="product-description">
+        <h4 class="lang" data-uk="Характеристики сорту:" data-ru="Характеристики сорта:">Характеристики сорту:</h4>
+        <ul>
+            <li><strong class="lang" data-uk="Походження:" data-ru="Происхождение:">Походження:</strong> 
+                <span class="lang" data-uk="сучасний селекційний сорт" data-ru="современный селекционный сорт">сучасний селекційний сорт</span>
+            </li>
+            <li><strong class="lang" data-uk="Термін дозрівання:" data-ru="Срок созревания:">Термін дозрівання:</strong> 
+                <span class="lang" data-uk="середній/середньо-пізній" data-ru="средний/средне-поздний">середній/середньо-пізній</span>
+            </li>
+            <li><strong class="lang" data-uk="Вага грона:" data-ru="Вес грозди:">Вага грона:</strong> 
+                <span class="lang" data-uk="великі" data-ru="крупные">великі</span>
+            </li>
+            <li><strong class="lang" data-uk="Форма грона:" data-ru="Форма грозди:">Форма грона:</strong> 
+                <span class="lang" data-uk="приваблива, елегантна" data-ru="привлекательная, элегантная">приваблива, елегантна</span>
+            </li>
+            <li><strong class="lang" data-uk="Ягоди:" data-ru="Ягоды:">Ягоди:</strong> 
+                <span class="lang" data-uk="великі, рівномірні" data-ru="крупные, равномерные">великі, рівномірні</span>
+            </li>
+            <li><strong class="lang" data-uk="Шкірка:" data-ru="Кожица:">Шкірка:</strong> 
+                <span class="lang" data-uk="тонка" data-ru="тонкая">тонка</span>
+            </li>
+            <li><strong class="lang" data-uk="М'якоть:" data-ru="Мякоть:">М'якоть:</strong> 
+                <span class="lang" data-uk="соковита" data-ru="сочная">соковита</span>
+            </li>
+            <li><strong class="lang" data-uk="Смак:" data-ru="Вкус:">Смак:</strong> 
+                <span class="lang" data-uk="гармонійний солодкий, з цікавими нотками" data-ru="гармоничный сладкий, с интересными нотами">гармонійний солодкий</span>
+            </li>
+            <li><strong class="lang" data-uk="Сила росту:" data-ru="Сила роста:">Сила росту:</strong> 
+                <span class="lang" data-uk="сильнорослі" data-ru="сильнорослые">сильнорослі</span>
+            </li>
+            <li><strong class="lang" data-uk="Врожайність:" data-ru="Урожайность:">Врожайність:</strong> 
+                <span class="lang" data-uk="висока" data-ru="высокая">висока</span>
+            </li>
+            <li><strong class="lang" data-uk="Транспортабельність:" data-ru="Транспортабельность:">Транспортабельність:</strong> 
+                <span class="lang" data-uk="відмінна" data-ru="отличная">відмінна</span>
+            </li>
+            <li><strong class="lang" data-uk="Адаптація:" data-ru="Адаптация:">Адаптація:</strong> 
+                <span class="lang" data-uk="добре адаптований для українських умов" data-ru="хорошо адаптирован для украинских условий">добре адаптований для України</span>
+            </li>
+            <li><strong class="lang" data-uk="Особливості:" data-ru="Особенности:">Особливості:</strong> 
+                <span class="lang" data-uk="унікальний дизайн, преміальна якість, японський шарм" data-ru="уникальный дизайн, премиальное качество, японский шарм">унікальний дизайн, преміальна якість</span>
+            </li>
+            <li><strong class="lang" data-uk="Статус:" data-ru="Статус:">Статус:</strong> 
+                <span class="lang" data-uk="рідкісний, колекційний, перспективний" data-ru="редкий, коллекционный, перспективный">рідкісний колекційний сорт</span>
+            </li>
+            <li><strong class="lang" data-uk="Призначення:" data-ru="Назначение:">Призначення:</strong> 
+                <span class="lang" data-uk="для свіжого споживання, колекціонування, подарунків" data-ru="для свежего употребления, коллекционирования, подарков">для колекціонування та подарунків</span>
+            </li>
+        </ul>
+        <p class="lang" data-uk="Татамі — це виноград для істинних знавців та колекціонерів! Сорт названий на честь японських солом'яних килимків, що символізує елегантність та досконалість. Кожна грона — це витвір мистецтва з ідеально рівномірними ягодами, ніжною шкіркою та вишуканим смаком. Якщо шукаєте щось особливе для свого виноградника або хочете вразити гостей унікальним смаком — Татамі ваш вибір!" 
+           data-ru="Татамі — это виноград для истинных ценителей и коллекционеров! Сорт назван в честь японских соломенных ковриков, что символизирует элегантность и совершенство. Каждая гроздь — это произведение искусства с идеально равномерными ягодами, нежной кожицей и изысканным вкусом. Если ищете что-то особенное для своего виноградника или хотите удивить гостей уникальным вкусом — Татамі ваш выбор!">
+           Виноград для істинних знавців та колекціонерів
+        </p>
+        <p class="lang" data-uk="⚠️ Увага: Сорт знаходиться на стадії вивчення, точні характеристики смаку та кольору можуть варіюватися залежно від умов вирощування. Це робить кожну грону унікальною та особливою!" 
+           data-ru="⚠️ Внимание: Сорт находится на стадии изучения, точные характеристики вкуса и цвета могут варьироваться в зависимости от условий выращивания. Это делает каждую гроздь уникальной и особенной!">
+           ⚠️ Унікальний колекційний сорт
+        </p>
+    </div>
+</div>
+            <div class="product" data-category="">
+    <div class="product-gallery" data-gallery-id="red-king">
+        <img src="https://i.postimg.cc/4xPPTFrP/1b8006.jpg" 
+             alt="Ред Кінг фото 1" class="active" onclick="openGallery('red-king', 0)">
+        <img src="https://i.postimg.cc/NjDDwPWJ/31c7e022-0426-4851-bd65-3abf09eb5176.jpg" 
+             alt="Ред Кінг фото 2" onclick="openGallery('red-king', 1)">
+        <img src="https://i.postimg.cc/3x11HbPq/b5e85a.jpg" 
+             alt="Ред Кінг фото 3" onclick="openGallery('red-king', 2)">
+    </div>
+    
+    <div class="gallery-controls">
+        <button class="gallery-btn active" onclick="changePhoto('red-king', 0)">●</button>
+        <button class="gallery-btn" onclick="changePhoto('red-king', 1)">●</button>
+        <button class="gallery-btn" onclick="changePhoto('red-king', 2)">●</button>
+    </div>
+    
+    <h3>Ред Кінг (Red King)</h3>
+    <p class="lang" data-uk="Королівський червоний хрусткий гігант" 
+       data-ru="Королевский красный хрустящий гигант">
+       Королівський червоний хрусткий гігант
+    </p>
+    <span class="product-price">1500 ₴</span>
+    
+    <div class="product-actions">
+        <button class="info-btn" onclick="toggleDescription(this)">
+            <i class="fas fa-info-circle"></i>
+        </button>
+        <button class="add-to-cart" onclick="addToCart('Ред Кінг (Red King)', 1500)">
+            <i class="fas fa-cart-plus"></i> 
+            <span class="lang" data-uk="Додати" data-ru="Добавить">Додати</span>
+        </button>
+    </div>
+    
+    <div class="product-description">
+        <h4 class="lang" data-uk="Характеристики сорту:" data-ru="Характеристики сорта:">Характеристики сорту:</h4>
+        <ul>
+            <li><strong class="lang" data-uk="Термін дозрівання:" data-ru="Срок созревания:">Термін дозрівання:</strong> 
+                <span class="lang" data-uk="середній/середньо-пізній (вересень)" data-ru="средний/средне-поздний (сентябрь)">середній/середньо-пізній</span>
+            </li>
+            <li><strong class="lang" data-uk="Вага грона:" data-ru="Вес грозди:">Вага грона:</strong> 800–1400 г</li>
+            <li><strong class="lang" data-uk="Форма грона:" data-ru="Форма грозди:">Форма грона:</strong> 
+                <span class="lang" data-uk="конічна, середньої щільності" data-ru="коническая, средней плотности">конічна, середньої щільності</span>
+            </li>
+            <li><strong class="lang" data-uk="Вага ягоди:" data-ru="Вес ягоды:">Вага ягоди:</strong> 
+                <span class="lang" data-uk="дуже велика (до 12–16 г)" data-ru="очень крупная (до 12–16 г)">дуже велика (до 12–16 г)</span>
+            </li>
+            <li><strong class="lang" data-uk="Форма ягоди:" data-ru="Форма ягоды:">Форма ягоди:</strong> 
+                <span class="lang" data-uk="овальна або подовжена" data-ru="овальная или удлиненная">овальна або подовжена</span>
+            </li>
+            <li><strong class="lang" data-uk="Колір ягоди:" data-ru="Цвет ягоды:">Колір ягоди:</strong> 
+                <span class="lang" data-uk="насичений червоний" data-ru="насыщенный красный">насичений червоний</span>
+            </li>
+            <li><strong class="lang" data-uk="Смак:" data-ru="Вкус:">Смак:</strong> 
+                <span class="lang" data-uk="гармонійний солодкий, свіжий, збалансований" data-ru="гармоничный сладкий, свежий, сбалансированный">гармонійний солодкий</span>
+            </li>
+            <li><strong class="lang" data-uk="М'якоть:" data-ru="Мякоть:">М'якоть:</strong> 
+                <span class="lang" data-uk="щільна, хрустка, соковита" data-ru="плотная, хрустящая, сочная">щільна, хрустка, соковита</span>
+            </li>
+            <li><strong class="lang" data-uk="Шкірка:" data-ru="Кожица:">Шкірка:</strong> 
+                <span class="lang" data-uk="тонка, але міцна, не тріскається" data-ru="тонкая, но прочная, не трескается">тонка, але міцна, не тріскається</span>
+            </li>
+            <li><strong class="lang" data-uk="Сила росту:" data-ru="Сила роста:">Сила росту:</strong> 
+                <span class="lang" data-uk="сильнорослі" data-ru="сильнорослые">сильнорослі</span>
+            </li>
+            <li><strong class="lang" data-uk="Врожайність:" data-ru="Урожайность:">Врожайність:</strong> 
+                <span class="lang" data-uk="висока та стабільна" data-ru="высокая и стабильная">висока та стабільна</span>
+            </li>
+            <li><strong class="lang" data-uk="Стійкість до дощів:" data-ru="Устойчивость к дождям:">Стійкість до дощів:</strong> 
+                <span class="lang" data-uk="висока" data-ru="высокая">висока</span>
+            </li>
+            <li><strong class="lang" data-uk="Транспортабельність:" data-ru="Транспортабельность:">Транспортабельність:</strong> 
+                <span class="lang" data-uk="відмінна" data-ru="отличная">відмінна</span>
+            </li>
+            <li><strong class="lang" data-uk="Зберігання:" data-ru="Хранение:">Зберігання:</strong> 
+                <span class="lang" data-uk="тривале" data-ru="длительное">тривале</span>
+            </li>
+            <li><strong class="lang" data-uk="Популярність:" data-ru="Популярность:">Популярність:</strong> 
+                <span class="lang" data-uk="популярний серед українських виноградарів" data-ru="популярен среди украинских виноградарей">популярний в Україні</span>
+            </li>
+            <li><strong class="lang" data-uk="Призначення:" data-ru="Назначение:">Призначення:</strong> 
+                <span class="lang" data-uk="ідеальний для свіжого споживання та продажу" data-ru="идеален для свежего употребления и продажи">ідеальний для продажу та споживання</span>
+            </li>
+        </ul>
+        <p class="lang" data-uk="Ред Кінг — справжній король на ринку свіжих ягід! Цей сорт вражає розміром — грона до 1,4 кг та ягоди до 16 грамів, при цьому зберігає ідеальну форму та колір навіть після транспортування. Його хрустка м'якоть та гармонійний солодкий смак роблять його улюбленим як у виробників, так і у споживачів. Якщо шукаєте надійний, врожайний та презентабельний сорт — Ред Кінг ваш вибір!" 
+           data-ru="Ред Кінг — настоящий король на рынке свежих ягод! Этот сорт поражает размером — гроздья до 1,4 кг и ягоды до 16 грамм, при этом сохраняет идеальную форму и цвет даже после транспортировки. Его хрустящая мякоть и гармоничный сладкий вкус делают его любимцем как у производителей, так и у потребителей. Если ищете надежный, урожайный и презентабельный сорт — Ред Кінг ваш выбор!">
+           Король ринку свіжих ягід
+        </p>
+    </div>
+</div>
+            <div class="product" data-category="new">
+    <div class="product-gallery" data-gallery-id="mango">
+        <img src="https://i.postimg.cc/W3Rb2jqv/2a396575-fe5a-4d48-b540-55be6334824b.jpg" 
+             alt="Кишмиш Манго фото 1" class="active" onclick="openGallery('mango', 0)">
+        <img src="https://i.postimg.cc/L5291TVG/3cb9b800-384a-4cac-a927-2c0132b87eb4.jpg" 
+             alt="Кишмиш Манго фото 2" onclick="openGallery('mango', 1)">
+        <img src="https://i.postimg.cc/tCRRRBJV/22100-(1).png" 
+             alt="Кишмиш Манго фото 3" onclick="openGallery('mango', 2)">
+        <img src="https://i.postimg.cc/VkpzR1Rf/e2cc9487-8667-4d88-92fe-02e3bf612f86.jpg" 
+             alt="Кишмиш Манго фото 4" onclick="openGallery('mango', 3)">
+    </div>
+    
+    <div class="gallery-controls">
+        <button class="gallery-btn active" onclick="changePhoto('mango', 0)">●</button>
+        <button class="gallery-btn" onclick="changePhoto('mango', 1)">●</button>
+        <button class="gallery-btn" onclick="changePhoto('mango', 2)">●</button>
+        <button class="gallery-btn" onclick="changePhoto('mango', 3)">●</button>
+    </div>
+    
+    <h3>Кишмиш Манго (Mango)</h3>
+    <p class="lang" data-uk="Екзотичний виноград з ароматом тропічного манго" 
+       data-ru="Экзотический виноград с ароматом тропического манго">
+       Екзотичний виноград з ароматом тропічного манго
+    </p>
+    <span class="product-price">1600 ₴</span>
+    
+    <div class="product-actions">
+        <button class="info-btn" onclick="toggleDescription(this)">
+            <i class="fas fa-info-circle"></i>
+        </button>
+        <button class="add-to-cart" onclick="addToCart('Кишмиш Манго (Mango)', 1600)">
+            <i class="fas fa-cart-plus"></i> 
+            <span class="lang" data-uk="Додати" data-ru="Добавить">Додати</span>
+        </button>
+    </div>
+    
+    <div class="product-description">
+        <h4 class="lang" data-uk="Характеристики сорту:" data-ru="Характеристики сорта:">Характеристики сорту:</h4>
+        <ul>
+            <li><strong class="lang" data-uk="Термін дозрівання:" data-ru="Срок созревания:">Термін дозрівання:</strong> 
+                <span class="lang" data-uk="середній (вересень)" data-ru="средний (сентябрь)">середній (вересень)</span>
+            </li>
+            <li><strong class="lang" data-uk="Вага грона:" data-ru="Вес грозди:">Вага грона:</strong> 600–1000 г</li>
+            <li><strong class="lang" data-uk="Форма грона:" data-ru="Форма грозди:">Форма грона:</strong> 
+                <span class="lang" data-uk="конічна, рихла" data-ru="коническая, рыхлая">конічна, рихла</span>
+            </li>
+            <li><strong class="lang" data-uk="Форма ягоди:" data-ru="Форма ягоды:">Форма ягоди:</strong> 
+                <span class="lang" data-uk="овальна або подовжена" data-ru="овальная или удлиненная">овальна або подовжена</span>
+            </li>
+            <li><strong class="lang" data-uk="Колір ягоди:" data-ru="Цвет ягоды:">Колір ягоди:</strong> 
+                <span class="lang" data-uk="яскраво-червоний/рожевий" data-ru="ярко-красный/розовый">яскраво-червоний/рожевий</span>
+            </li>
+            <li><strong class="lang" data-uk="Аромат та смак:" data-ru="Аромат и вкус:">Аромат та смак:</strong> 
+                <span class="lang" data-uk="виразний тропічний аромат манго, солодкий, без кислинки" data-ru="выраженный тропический аромат манго, сладкий, без кислинки">виразний тропічний аромат манго</span>
+            </li>
+            <li><strong class="lang" data-uk="М'якоть:" data-ru="Мякоть:">М'якоть:</strong> 
+                <span class="lang" data-uk="м'ясиста, дуже соковита, щільна" data-ru="мясистая, очень сочная, плотная">м'ясиста, дуже соковита</span>
+            </li>
+            <li><strong class="lang" data-uk="Насіння:" data-ru="Семена:">Насіння:</strong> 
+                <span class="lang" data-uk="частково безнасінний (III–IV клас), при обробці ГК — повністю кишмиш" data-ru="частично бессемянный, при обработке ГК — полностью кишмиш">частково безнасінний</span>
+            </li>
+            <li><strong class="lang" data-uk="Шкірка:" data-ru="Кожица:">Шкірка:</strong> 
+                <span class="lang" data-uk="тонка, їстівна" data-ru="тонкая, съедобная">тонка, їстівна</span>
+            </li>
+            <li><strong class="lang" data-uk="Сила росту:" data-ru="Сила роста:">Сила росту:</strong> 
+                <span class="lang" data-uk="сильнорослі" data-ru="сильнорослые">сильнорослі</span>
+            </li>
+            <li><strong class="lang" data-uk="Врожайність:" data-ru="Урожайность:">Врожайність:</strong> 
+                <span class="lang" data-uk="висока" data-ru="высокая">висока</span>
+            </li>
+            <li><strong class="lang" data-uk="Стійкість до розтріскування:" data-ru="Устойчивость к растрескиванию:">Стійкість до розтріскування:</strong> 
+                <span class="lang" data-uk="висока (навіть у дощову погоду)" data-ru="высокая (даже в дождливую погоду)">висока</span>
+            </li>
+            <li><strong class="lang" data-uk="Транспортабельність:" data-ru="Транспортабельность:">Транспортабельність:</strong> 
+                <span class="lang" data-uk="відмінна" data-ru="отличная">відмінна</span>
+            </li>
+            <li><strong class="lang" data-uk="Особливості:" data-ru="Особенности:">Особливості:</strong> 
+                <span class="lang" data-uk="унікальний тропічний аромат, стійкість до розтріскування, можливість обробки ГК" data-ru="уникальный тропический аромат, устойчивость к растрескиванию, возможность обработки ГК">унікальний тропічний аромат</span>
+            </li>
+            <li><strong class="lang" data-uk="Рекомендація:" data-ru="Рекомендация:">Рекомендація:</strong> 
+                <span class="lang" data-uk="ідеальний для свіжого споживання та продажу" data-ru="идеален для свежего употребления и продажи">ідеальний для свіжого споживання та продажу</span>
+            </li>
+        </ul>
+        <p class="lang" data-uk="Кишмиш Манго — це сенсація серед любителів екзотики! Уявіть собі солодкі соковиті ягоди з виразним тропічним ароматом стиглого манго. Цей сорт поєднує в собі всі переваги класичного винограду та неповторний екзотичний смак, який не залишить байдужим жодного гурмана. Додайте тропіки до свого виноградника!" 
+           data-ru="Кишмиш Манго — это сенсация среди любителей экзотики! Представьте себе сладкие сочные ягоды с выраженным тропическим ароматом спелого манго. Этот сорт сочетает в себе все преимущества классического винограда и неповторимый экзотический вкус, который не оставит равнодушным ни одного гурмана. Добавьте тропики в свой виноградник!">
+           Тропічна сенсація для вашого виноградника
+        </p>
+    </div>
+</div>
+            <div class="product" data-category="new">
+    <div class="product-gallery" data-gallery-id="grape-dream">
+        <img src="https://i.postimg.cc/rwd8WvMg/26c6a20e-8063-4d68-985f-cb7c223b54cc.jpg" 
+             alt="Грейп Дрім фото 1" class="active" onclick="openGallery('grape-dream', 0)">
+        <img src="https://i.postimg.cc/vBvMbyt8/34ca961b-c097-42ac-b058-c86a097ebb5b.jpg" 
+             alt="Грейп Дрім фото 2" onclick="openGallery('grape-dream', 1)">
+    </div>
+    
+    <div class="gallery-controls">
+        <button class="gallery-btn active" onclick="changePhoto('grape-dream', 0)">●</button>
+        <button class="gallery-btn" onclick="changePhoto('grape-dream', 1)">●</button>
+    </div>
+    
+    <h3>Грейп Дрім (Grape Dream)</h3>
+    <p class="lang" data-uk="Мрія про ідеальний кишмиш з карамельними нотками" 
+       data-ru="Мечта об идеальном кишмише с карамельными нотками">
+       Мрія про ідеальний кишмиш з карамельними нотками
+    </p>
+    <span class="product-price">1800 ₴</span>
+    
+    <div class="product-actions">
+        <button class="info-btn" onclick="toggleDescription(this)">
+            <i class="fas fa-info-circle"></i>
+        </button>
+        <button class="add-to-cart" onclick="addToCart('Грейп Дрім (Grape Dream)', 1800)">
+            <i class="fas fa-cart-plus"></i> 
+            <span class="lang" data-uk="Додати" data-ru="Добавить">Додати</span>
+        </button>
+    </div>
+    
+    <div class="product-description">
+        <h4 class="lang" data-uk="Характеристики сорту:" data-ru="Характеристики сорта:">Характеристики сорту:</h4>
+        <ul>
+            <li><strong class="lang" data-uk="Походження:" data-ru="Происхождение:">Походження:</strong> 
+                <span class="lang" data-uk="невідоме (досліджується)" data-ru="неизвестное (изучается)">невідоме (досліджується)</span>
+            </li>
+            <li><strong class="lang" data-uk="Термін дозрівання:" data-ru="Срок созревания:">Термін дозрівання:</strong> 
+                <span class="lang" data-uk="середній (серпень–вересень)" data-ru="средний (август–сентябрь)">середній</span>
+            </li>
+            <li><strong class="lang" data-uk="Вага грона:" data-ru="Вес грозди:">Вага грона:</strong> 500–800 г</li>
+            <li><strong class="lang" data-uk="Форма грона:" data-ru="Форма грозди:">Форма грона:</strong> 
+                <span class="lang" data-uk="конічна, рихла" data-ru="коническая, рыхлая">конічна, рихла</span>
+            </li>
+            <li><strong class="lang" data-uk="Форма ягоди:" data-ru="Форма ягоды:">Форма ягоди:</strong> 
+                <span class="lang" data-uk="подовжено-овальна (finger-like)" data-ru="удлиненно-овальная">подовжено-овальна</span>
+            </li>
+            <li><strong class="lang" data-uk="Колір ягоди:" data-ru="Цвет ягоды:">Колір ягоди:</strong> 
+                <span class="lang" data-uk="світло-жовтий/золотий" data-ru="светло-желтый/золотистый">світло-жовтий/золотий</span>
+            </li>
+            <li><strong class="lang" data-uk="Смак:" data-ru="Вкус:">Смак:</strong> 
+                <span class="lang" data-uk="гармонійний солодкий, з карамельними нотками, без кислинки" data-ru="гармоничный сладкий, с карамельными нотами, без кислинки">гармонійний солодкий, з карамельними нотками</span>
+            </li>
+            <li><strong class="lang" data-uk="М'якоть:" data-ru="Мякоть:">М'якоть:</strong> 
+                <span class="lang" data-uk="соковита, щільна, хрустка" data-ru="сочная, плотная, хрустящая">соковита, щільна, хрустка</span>
+            </li>
+            <li><strong class="lang" data-uk="Насіння:" data-ru="Семена:">Насіння:</strong> 
+                <span class="lang" data-uk="кишмишний (безнасінний)" data-ru="кишмишный (бессемянный)">кишмишний</span>
+            </li>
+            <li><strong class="lang" data-uk="Шкірка:" data-ru="Кожица:">Шкірка:</strong> 
+                <span class="lang" data-uk="тонка, їстівна" data-ru="тонкая, съедобная">тонка, їстівна</span>
+            </li>
+            <li><strong class="lang" data-uk="Сила росту:" data-ru="Сила роста:">Сила росту:</strong> 
+                <span class="lang" data-uk="середньо-сильна" data-ru="средне-сильная">середньо-сильна</span>
+            </li>
+            <li><strong class="lang" data-uk="Врожайність:" data-ru="Урожайность:">Врожайність:</strong> 
+                <span class="lang" data-uk="перспективна, добра для приватного вирощування" data-ru="перспективная, хорошая для частного выращивания">перспективна</span>
+            </li>
+            <li><strong class="lang" data-uk="Особливості:" data-ru="Особенности:">Особливості:</strong> 
+                <span class="lang" data-uk="нагадує Gold Finger, ефектний вигляд, рідкісний сорт" data-ru="напоминает Gold Finger, эффектный вид, редкий сорт">нагадує Gold Finger, ефектний вигляд</span>
+            </li>
+        </ul>
+        <p class="lang" data-uk="Грейп Дрім — це справжня мрія для шанувальників елітного винограду: подовжені золотисті ягоди з карамельним післясмаком, що ідеально поєднують гарний вигляд і вишуканий смак. Рідкісний перспективний сорт, який швидко стане окрасою вашого виноградника та улюбленим десертом на столі!" 
+           data-ru="Грейп Дрім — это настоящая мечта для ценителей элитного винограда: удлиненные золотистые ягоды с карамельным послевкусием, идеально сочетающие красивый вид и изысканный вкус. Редкий перспективный сорт, который быстро станет украшением вашего виноградника и любимым десертом на столе!">
+           Елітний кишмиш для справжніх гурманів
+        </p>
+    </div>
+</div>
+            <!-- Кишмиш Подяка Полякам -->
+<div class="product" data-category="new">
+    <div class="product-gallery" data-gallery-id="podjaka">
+        <img src="https://i.postimg.cc/rwW5jZJL/666080af-e400-4f89-ab53-5bea1f5936ce.jpg" 
+             alt="Кишмиш Подяка Полякам" class="active" 
+             onclick="openGallery('podjaka', 0)">
+        <img src="https://i.postimg.cc/8zhrMJ1m/dd9a44b8-c0dc-4485-bc57-b0e0d7a9b3d3.jpg" 
+             alt="Кишмиш Подяка Полякам фото 2" 
+             onclick="openGallery('podjaka', 1)">
+        <img src="https://i.postimg.cc/XqGrJXHf/fe3c5b96-983b-438f-80f8-d1655cfcb16d.jpg" 
+             alt="Кишмиш Подяка Полякам фото 3" 
+             onclick="openGallery('podjaka', 2)">
+        <button class="gallery-fullscreen-btn" onclick="openGallery('podjaka', 0)">
+            <i class="fas fa-expand"></i>
+        </button>
+    </div>
+    
+    <div class="gallery-controls">
+        <button class="gallery-btn active" onclick="changePhoto('podjaka', 0)">●</button>
+        <button class="gallery-btn" onclick="changePhoto('podjaka', 1)">●</button>
+        <button class="gallery-btn" onclick="changePhoto('podjaka', 2)">●</button>
+    </div>
+    
+    <h3>Кишмиш Подяка Полякам (Podyaka Polyakam Seedless)</h3>
+    <p class="lang" data-uk="Вдячність у кожній ягоді. Перспективний безнасінний сорт з великими соковитими ягодами та гармонійним смаком" 
+       data-ru="Благодарность в каждой ягоде. Перспективный бессемянный сорт с крупными сочными ягодами и гармоничным вкусом">
+       Вдячність у кожній ягоді. Перспективний безнасінний сорт з великими соковитими ягодами
+    </p>
+    <span class="product-price">650 ₴</span>
+    
+    <div class="product-actions">
+        <button class="info-btn" onclick="toggleDescription(this)">
+            <i class="fas fa-info-circle"></i>
+        </button>
+        <button class="add-to-cart" onclick="addToCart('Кишмиш Подяка Полякам (Podyaka Polyakam Seedless)', 650)">
+            <i class="fas fa-cart-plus"></i> 
+            <span class="lang" data-uk="Додати" data-ru="Добавить">Додати</span>
+        </button>
+    </div>
+    
+    <div class="product-description">
+        <h4 class="lang" data-uk="Характеристики сорту:" data-ru="Характеристики сорта:">Характеристики сорту:</h4>
+        <ul>
+            <li><strong class="lang" data-uk="Термін дозрівання:" data-ru="Срок созревания:">Термін дозрівання:</strong> 
+                <span class="lang" data-uk="ранньо-середній (серпень–вересень)" data-ru="ранне-средний (август–сентябрь)">ранньо-середній</span>
+            </li>
+            <li><strong class="lang" data-uk="Вага грона:" data-ru="Вес грозди:">Вага грона:</strong> 600–900 г</li>
+            <li><strong class="lang" data-uk="Вага ягоди:" data-ru="Вес ягоды:">Вага ягоди:</strong> 10–16 г</li>
+            <li><strong class="lang" data-uk="Розмір ягоди:" data-ru="Размер ягоды:">Розмір ягоди:</strong> 22×28–30 мм</li>
+            <li><strong class="lang" data-uk="Колір ягоди:" data-ru="Цвет ягоды:">Колір ягоди:</strong> 
+                <span class="lang" data-uk="насичений червоний або сливовий" data-ru="насыщенный красный или сливовый">насичений червоний або сливовий</span>
+            </li>
+            <li><strong class="lang" data-uk="Смак:" data-ru="Вкус:">Смак:</strong> 
+                <span class="lang" data-uk="гармонійний солодкий, без кислинки, м'ясистий та соковитий" data-ru="гармоничный сладкий, без кислинки, мясистый и сочный">гармонійний солодкий, без кислинки</span>
+            </li>
+            <li><strong class="lang" data-uk="Безнасінність:" data-ru="Бессемянность:">Безнасінність:</strong> 
+                <span class="lang" data-uk="високий клас (незначні рудименти)" data-ru="высокий класс (незначительные рудименты)">високий клас</span>
+            </li>
+            <li><strong class="lang" data-uk="Врожайність:" data-ru="Урожайность:">Врожайність:</strong> 
+                <span class="lang" data-uk="висока та стабільна" data-ru="высокая и стабильная">висока та стабільна</span>
+            </li>
+            <li><strong class="lang" data-uk="Переваги:" data-ru="Преимущества:">Переваги:</strong> 
+                <span class="lang" data-uk="стійкий до транспортування, ідеальний для свіжого споживання" data-ru="устойчив к транспортировке, идеален для свежего потребления">стійкий до транспортування</span>
+            </li>
+        </ul>
+    </div>
+</div>
+            
+            <!-- Кишмиш Карліта -->
+            <div class="product" data-category="new">
+                <div class="product-gallery" data-gallery-id="carlita">
+                    <img src="https://i.postimg.cc/DfRdMKGF/carlita2-a61422a450ea2184ddb55a2b5cd0e30d.jpg" 
+                         alt="Carlita" class="active" 
+                         onclick="openGallery('carlita', 0)">
+                    <button class="gallery-fullscreen-btn" onclick="openGallery('carlita', 0)">
+                        <i class="fas fa-expand"></i>
+                    </button>
+                </div>
+                
+                <div class="gallery-controls">
+                    <button class="gallery-btn active" onclick="changePhoto('carlita', 0)">●</button>
+                </div>
+                
+                <h3>Кишмиш Карліта</h3>
+                <p class="lang" data-uk="Інноваційний безнасінний сорт з яскраво-червоними ягодами" 
+                   data-ru="Инновационный бессемянный сорт с ярко-красными ягодами">
+                   Інноваційний безнасінний сорт з яскраво-червоними ягодами
+                </p>
+                <span class="product-price">400 ₴</span>
+                
+                <div class="product-actions">
+                    <button class="info-btn" onclick="toggleDescription(this)">
+                        <i class="fas fa-info-circle"></i>
+                    </button>
+                    <button class="add-to-cart" onclick="addToCart('Carlita', 400)">
+                        <i class="fas fa-cart-plus"></i> 
+                        <span class="lang" data-uk="Додати" data-ru="Добавить">Додати</span>
+                    </button>
+                </div>
+                
+                <div class="product-description">
+                    <h4 class="lang" data-uk="Характеристики сорту:" data-ru="Характеристики сорта:">Характеристики сорту:</h4>
+                    <ul>
+                        <li><strong class="lang" data-uk="Селекція:" data-ru="Селекция:">Селекція:</strong> Sheehan Genetics</li>
+                        <li><strong class="lang" data-uk="Вага грона:" data-ru="Вес грозди:">Вага грона:</strong> 
+                            <span class="lang" data-uk="дуже великі" data-ru="очень крупные">дуже великі</span>
+                        </li>
+                        <li><strong class="lang" data-uk="Вага ягоди:" data-ru="Вес ягоды:">Вага ягоди:</strong> 7–12 г</li>
+                        <li><strong class="lang" data-uk="Колір ягоди:" data-ru="Цвет ягоды:">Колір ягоди:</strong> 
+                            <span class="lang" data-uk="яскраво-червоний" data-ru="ярко-красный">яскраво-червоний</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+        
+        <!-- Панель інструкцій Viber -->
+        <div id="viber-help-panel">
+            <h3><i class="fab fa-viber"></i> <span class="lang" data-uk="Як відправити замовлення" data-ru="Как отправить заказ">Як відправити замовлення</span></h3>
+            
+            <div class="instruction-step">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <strong class="lang" data-uk="Додайте товари в кошик" data-ru="Добавьте товары в корзину">Додайте товари в кошик</strong>
+                    <p class="lang" data-uk="Натисніть 'Додати' на потрібних сортах винограду" data-ru="Нажмите 'Добавить' на нужных сортах винограда">Натисніть 'Додати' на потрібних сортах винограду</p>
+                </div>
+            </div>
+            
+            <div class="instruction-step">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <strong class="lang" data-uk="Натисніть велику кнопку Viber" data-ru="Нажмите большую кнопку Viber">Натисніть велику кнопку Viber</strong>
+                    <p class="lang" data-uk="Текст замовлення автоматично скопіюється" data-ru="Текст заказа автоматически скопируется">Текст замовлення автоматично скопіюється</p>
+                </div>
+            </div>
+            
+            <div class="instruction-step">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <strong class="lang" data-uk="Відправте у Viber" data-ru="Отправьте в Viber">Відправте у Viber</strong>
+                    <p class="lang" data-uk="Відкриється Viber з чатом 'Геннадій' - просто вставте текст та відправте" data-ru="Откроется Viber с чатом 'Геннадий' - просто вставьте текст и отправьте">Відкриється Viber з чатом 'Геннадій' - просто вставте текст та відправте</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Велика кнопка Viber -->
+        <button id="viber-order-btn" onclick="sendViberOrder()">
+            <i class="fab fa-viber"></i>
+            <span class="lang" data-uk="ВІДПРАВИТИ ЗАМОВЛЕННЯ У VIBER" data-ru="ОТПРАВИТЬ ЗАКАЗ В VIBER">ВІДПРАВИТИ ЗАМОВЛЕННЯ У VIBER</span>
+            <div class="pulse"></div>
+        </button>
+
+    </div>
+</div>
+
+<footer>
+    <p><i class="fas fa-seedling"></i> &copy; 2024 <span class="lang" data-uk="Геннадій Виноград. Колекційний виноградник" 
+        data-ru="Геннадий Виноград. Коллекционный виноградник">Геннадій Виноград. Колекційний виноградник</span> 💚</p>
+    <p style="margin-top: 10px; opacity: 0.9;">
+        <i class="fas fa-phone"></i> +380 68 367 24 22 | 
+        <i class="fab fa-viber"></i> <span class="lang" data-uk="Viber доступний" data-ru="Viber доступен">Viber доступний</span> |
+        <i class="fab fa-youtube"></i> <a href="https://youtube.com/@gen_vin?si=Sv-_MztqFarN_qWV" target="_blank" style="color: white; text-decoration: underline;">YouTube канал</a>
+    </p>
+</footer>
+
+<script>
+// Глобальные переменные
+let currentLanguage = 'uk';
+let cart = [];
+let cartVisible = false;
+let currentOrderText = '';
+
+// Инициализация при загрузке
+document.addEventListener('DOMContentLoaded', () => {
+    // Загрузка языка
+    const savedLanguage = localStorage.getItem('grapeLanguage');
+    if (savedLanguage) {
+        changeLanguage(savedLanguage);
+    }
+    
+    // Загрузка корзины
+    const savedCart = localStorage.getItem('grapeCart');
+    if (savedCart) {
+        cart = JSON.parse(savedCart);
+        renderCart();
+    }
+    
+    // Обновление кнопки Viber в корзине
+    updateCartViberButton();
+    
+    // Сохранение корзины каждые 5 секунд
+    setInterval(() => {
+        localStorage.setItem('grapeCart', JSON.stringify(cart));
+    }, 5000);
+});
+
+// Смена языка
+function changeLanguage(lang) {
+    if (lang === currentLanguage) return;
+    
+    currentLanguage = lang;
+    
+    // Обновляем кнопки переключения языка
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.remove('active');
+        if (btn.textContent.includes(lang === 'uk' ? 'УКР' : 'РУС')) {
+            btn.classList.add('active');
+        }
+    });
+    
+    // Обновляем все текстовые элементы с классом lang
+    document.querySelectorAll('.lang').forEach(element => {
+        const ukText = element.getAttribute('data-uk');
+        const ruText = element.getAttribute('data-ru');
+        if (ukText && ruText) {
+            element.textContent = lang === 'uk' ? ukText : ruText;
+        }
+    });
+    
+    // Обновляем текст в корзине
+    renderCart();
+    
+    // Обновляем кнопку Viber в корзине
+    updateCartViberButton();
+    
+    // Сохраняем язык
+    localStorage.setItem('grapeLanguage', lang);
+    
+    // Показываем уведомление
+    showNotification(lang === 'uk' ? 'Мову змінено на українську' : 'Язык изменен на русский');
+}
+
+// Добавление в корзину
+function addToCart(name, price) {
+    const existingItem = cart.find(item => item.name === name);
+    if (existingItem) {
+        existingItem.quantity += 1;
+    } else {
+        cart.push({ name, price, quantity: 1 });
+    }
+    
+    renderCart();
+    showNotification(currentLanguage === 'uk' 
+        ? `Додано: ${name}` 
+        : `Добавлено: ${name}`);
+    
+    // Обновляем кнопку Viber в корзине
+    updateCartViberButton();
+    
+    // Показываем корзину на 3 секунды
+    if (!cartVisible) {
+        showCartTemporarily();
+    }
+    
+    // Показываем напоминание в корзине
+    showCartReminder();
+}
+
+// Удаление из корзины
+function removeFromCart(name) {
+    const index = cart.findIndex(item => item.name === name);
+    if (index !== -1) {
+        cart.splice(index, 1);
+        showNotification(currentLanguage === 'uk'
+            ? `Видалено: ${name}`
+            : `Удалено: ${name}`);
+    }
+    renderCart();
+    updateCartViberButton();
+}
+
+// Изменение количества
+function updateQuantity(name, change) {
+    const item = cart.find(item => item.name === name);
+    if (item) {
+        item.quantity += change;
+        if (item.quantity < 1) {
+            removeFromCart(name);
+            return;
+        }
+        renderCart();
+        updateCartViberButton();
+    }
+}
+
+// Отрисовка корзины
+function renderCart() {
+    const cartItems = document.getElementById('cart-items');
+    const cartTotal = document.getElementById('cart-total');
+    const cartCount = document.getElementById('cart-count');
+
+    if (cart.length === 0) {
+        const emptyText = currentLanguage === 'uk' 
+            ? 'Поки що порожньо' 
+            : 'Пока пусто';
+        cartItems.innerHTML = `<div style="text-align: center; padding: 20px; color: #666;">
+            <i class="fas fa-shopping-cart" style="font-size: 2em; margin-bottom: 10px; opacity: 0.5;"></i>
+            <p>${emptyText}</p>
+        </div>`;
+        
+        const totalText = currentLanguage === 'uk' ? 'Сума:' : 'Сумма:';
+        cartTotal.innerHTML = `<strong>${totalText} 0 ₴</strong>`;
+        cartCount.textContent = '0';
+        cartCount.style.display = 'none';
+        return;
+    }
+
+    let total = 0;
+    let itemCount = 0;
+    let html = '';
+
+    cart.forEach(item => {
+        const itemTotal = item.price * item.quantity;
+        total += itemTotal;
+        itemCount += item.quantity;
+        
+        html += `
+            <div class="cart-item">
+                <div class="cart-item-info">
+                    <strong>${item.name}</strong><br>
+                    <small>${item.price} ₴ × ${item.quantity} = ${itemTotal} ₴</small>
+                </div>
+                <div class="cart-item-controls">
+                    <button class="quantity-btn" onclick="updateQuantity('${item.name}', -1)">-</button>
+                    <span style="min-width: 30px; text-align: center;">${item.quantity}</span>
+                    <button class="quantity-btn" onclick="updateQuantity('${item.name}', 1)">+</button>
+                    <button class="remove-item" onclick="removeFromCart('${item.name}')">
+                        <i class="fas fa-trash"></i>
+                    </button>
+                </div>
+            </div>
+        `;
+    });
+
+    cartItems.innerHTML = html;
+    const totalText = currentLanguage === 'uk' ? 'Сума:' : 'Сумма:';
+    cartTotal.innerHTML = `<strong>${totalText} ${total} ₴</strong>`;
+    cartCount.textContent = itemCount;
+    cartCount.style.display = 'inline';
+}
+
+// Обновление кнопки Viber в корзине
+function updateCartViberButton() {
+    const viberBtn = document.getElementById('cart-viber-btn');
+    const reminder = document.getElementById('cart-reminder');
+    
+    if (cart.length === 0) {
+        viberBtn.disabled = true;
+        viberBtn.innerHTML = `<i class="fab fa-viber"></i> <span class="lang" data-uk="Надіслати у Viber" data-ru="Отправить в Viber">Надіслати у Viber</span>`;
+        if (reminder) reminder.style.display = 'none';
+    } else {
+        viberBtn.disabled = false;
+        const itemsText = currentLanguage === 'uk' ? 'товарів' : 'товаров';
+        viberBtn.innerHTML = `<i class="fab fa-viber"></i> <span class="lang" data-uk="Надіслати замовлення" data-ru="Отправить заказ">Надіслати замовлення</span> (${cart.length} ${itemsText})`;
+        if (reminder) reminder.style.display = 'block';
+    }
+}
+
+// Показать напоминание в корзине
+function showCartReminder() {
+    const reminder = document.getElementById('cart-reminder');
+    if (reminder) {
+        reminder.style.display = 'block';
+        
+        // Автоматически скрыть через 10 секунд
+        setTimeout(() => {
+            if (reminder) reminder.style.display = 'none';
+        }, 10000);
+    }
+}
+
+// Переключение корзины
+function toggleCart() {
+    const cartContainer = document.getElementById('cart-container');
+    cartVisible = !cartVisible;
+    cartContainer.classList.toggle('show');
+}
+
+// Временное отображение корзины
+function showCartTemporarily() {
+    const cartContainer = document.getElementById('cart-container');
+    cartVisible = true;
+    cartContainer.classList.add('show');
+    
+    setTimeout(() => {
+        if (cartVisible) {
+            cartVisible = false;
+            cartContainer.classList.remove('show');
+        }
+    }, 3000);
+}
+
+// Показать/скрыть описание товара
+function toggleDescription(button) {
+    const product = button.closest('.product');
+    const description = product.querySelector('.product-description');
+    const isVisible = description.style.display === 'block';
+    
+    // Закрыть все другие описания
+    document.querySelectorAll('.product-description').forEach(desc => {
+        if (desc !== description) {
+            desc.style.display = 'none';
+        }
+    });
+    
+    description.style.display = isVisible ? 'none' : 'block';
+    button.innerHTML = isVisible ? 
+        '<i class="fas fa-info-circle"></i>' : 
+        '<i class="fas fa-times"></i>';
+}
+
+// Фильтрация товаров
+function filterProducts(category) {
+    const products = document.querySelectorAll('.product');
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    
+    // Обновление активных кнопок
+    filterButtons.forEach(btn => {
+        btn.classList.remove('active');
+        if ((category === 'all' && btn.textContent.includes(currentLanguage === 'uk' ? 'Всі' : 'Все')) ||
+            (category === 'new' && btn.textContent.includes('Новинки'))) {
+            btn.classList.add('active');
+        }
+    });
+    
+    products.forEach(product => {
+        if (category === 'all' || product.dataset.category.includes(category)) {
+            product.style.display = 'block';
+            setTimeout(() => {
+                product.style.opacity = '1';
+                product.style.transform = 'translateY(0)';
+            }, 100);
+        } else {
+            product.style.opacity = '0';
+            product.style.transform = 'translateY(20px)';
+            setTimeout(() => {
+                product.style.display = 'none';
+            }, 300);
+        }
+    });
+}
+
+// Показать уведомление
+function showNotification(message, type = 'success') {
+    // Удаляем старые уведомления
+    document.querySelectorAll('.notification').forEach(n => n.remove());
+    
+    const notification = document.createElement('div');
+    notification.className = 'notification';
+    notification.innerHTML = `
+        <i class="fas fa-${type === 'success' ? 'check-circle' : 'exclamation-circle'}"></i>
+        <span>${message}</span>
+    `;
+    
+    document.body.appendChild(notification);
+    
+    setTimeout(() => {
+        if (notification.parentNode) {
+            notification.remove();
+        }
+    }, 3000);
+}
+
+// ГАЛЕРЕЯ
+function changePhoto(galleryId, index) {
+    const gallery = document.querySelector(`[data-gallery-id="${galleryId}"]`);
+    const images = gallery.querySelectorAll('img');
+    const buttons = gallery.parentElement.querySelectorAll('.gallery-btn');
+    
+    images.forEach(img => img.classList.remove('active'));
+    buttons.forEach(btn => btn.classList.remove('active'));
+    
+    images[index].classList.add('active');
+    buttons[index].classList.add('active');
+}
+
+function openGallery(galleryId, startIndex) {
+    const gallery = document.querySelector(`[data-gallery-id="${galleryId}"]`);
+    const images = gallery.querySelectorAll('img');
+    
+    // Просто переключаем фото
+    changePhoto(galleryId, startIndex);
+}
+
+// VIBER ЗАКАЗ - ОСНОВНАЯ ФУНКЦИЯ
+function sendViberOrder() {
+    if (cart.length === 0) {
+        showNotification(currentLanguage === 'uk' 
+            ? 'Кошик порожній! Додайте товари' 
+            : 'Корзина пуста! Добавьте товары', 'error');
+        return;
+    }
+
+    // Показываем форму для ввода данных
+    showOrderForm();
+}
+
+// Показать форму заказа
+function showOrderForm() {
+    // Создаем модальное окно с формой
+    const formModal = document.createElement('div');
+    formModal.className = 'viber-modal';
+    formModal.id = 'order-form-modal';
+    
+    let total = 0;
+    let orderSummary = '';
+    
+    cart.forEach(item => {
+        const itemTotal = item.price * item.quantity;
+        total += itemTotal;
+        orderSummary += `• ${item.name} - ${item.quantity} шт. = ${itemTotal} грн\n`;
+    });
+    
+    formModal.innerHTML = `
+        <div class="viber-modal-content" style="max-width: 500px; max-height: 85vh; overflow-y: auto;">
+            <button class="viber-modal-close" onclick="closeOrderForm()">&times;</button>
+            
+            <h2 style="color: #4a7c59; margin-bottom: 20px; padding-top: 10px;">
+                <i class="fas fa-clipboard-check"></i> 
+                <span class="lang" data-uk="Оформлення замовлення" data-ru="Оформление заказа">Оформлення замовлення</span>
+            </h2>
+            
+            <div class="order-summary">
+                <h4 class="lang" data-uk="Ваше замовлення:" data-ru="Ваш заказ:">Ваше замовлення:</h4>
+                <pre style="white-space: pre-wrap; font-family: inherit; margin: 10px 0; font-size: 14px;">${orderSummary}</pre>
+                <p style="text-align: right; font-weight: bold; margin-top: 10px;">
+                    <span class="lang" data-uk="Всього:" data-ru="Итого:">Всього:</span> ${total} грн
+                </p>
+            </div>
+            
+            <form id="customer-data-form" onsubmit="processOrderForm(event)" style="margin-bottom: 20px;">
+                <div class="form-group">
+                    <label for="customer-name">
+                        <span class="lang" data-uk="Ім'я та прізвище" data-ru="Имя и фамилия">Ім'я та прізвище</span>
+                        <span class="form-required">*</span>
+                    </label>
+                    <input type="text" id="customer-name" required 
+                           placeholder="${currentLanguage === 'uk' ? 'Іван Іваненко' : 'Иван Иванов'}" 
+                           autocomplete="name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="customer-phone">
+                        <span class="lang" data-uk="Номер телефону" data-ru="Номер телефона">Номер телефону</span>
+                        <span class="form-required">*</span>
+                    </label>
+                    <input type="tel" id="customer-phone" required 
+                           placeholder="+380501234567" 
+                           autocomplete="tel"
+                           pattern="^\+?[0-9\s\-\(\)]+$">
+                </div>
+                
+                <div class="form-group">
+                    <label for="customer-city">
+                        <span class="lang" data-uk="Місто отримання" data-ru="Город получения">Місто отримання</span>
+                        <span class="form-required">*</span>
+                    </label>
+                    <input type="text" id="customer-city" required 
+                           placeholder="${currentLanguage === 'uk' ? 'Київ' : 'Киев'}" 
+                           autocomplete="address-level2">
+                </div>
+                
+                <div class="form-group">
+                    <label for="nova-poshta">
+                        <span class="lang" data-uk="Номер відділення Нової Пошти" data-ru="Номер отделения Новой Почты">Номер відділення Нової Пошти</span>
+                        <span class="form-required">*</span>
+                    </label>
+                    <input type="text" id="nova-poshta" required 
+                           placeholder="${currentLanguage === 'uk' ? 'Відділення №1' : 'Отделение №1'}" 
+                           autocomplete="off">
+                </div>
+                
+                <div class="form-group">
+                    <label for="customer-comment">
+                        <span class="lang" data-uk="Коментар до замовлення" data-ru="Комментарий к заказу">Коментар до замовлення</span>
+                        <span style="color: #666; font-size: 0.9em;">(${currentLanguage === 'uk' ? 'не обов\'язково' : 'не обязательно'})</span>
+                    </label>
+                    <textarea id="customer-comment" rows="3" 
+                              placeholder="${currentLanguage === 'uk' ? 'Додаткові побажання...' : 'Дополнительные пожелания...'}" 
+                              style="width: 100%; padding: 14px; border: 2px solid #ddd; border-radius: 10px; font-family: inherit; font-size: 16px;"></textarea>
+                </div>
+                
+                <div class="form-buttons">
+                    <button type="button" class="form-cancel-btn" onclick="closeOrderForm()">
+                        <span class="lang" data-uk="Скасувати" data-ru="Отмена">Скасувати</span>
+                    </button>
+                    <button type="submit" class="form-submit-btn">
+                        <i class="fab fa-viber"></i>
+                        <span class="lang" data-uk="Відправити у Viber" data-ru="Отправить в Viber">Відправити у Viber</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    `;
+    
+    document.body.appendChild(formModal);
+    document.body.style.overflow = 'hidden';
+    
+    // Фокусируемся на первом поле
+    setTimeout(() => {
+        document.getElementById('customer-name').focus();
+    }, 300);
+}
+
+// Закрыть форму заказа
+function closeOrderForm() {
+    const modal = document.getElementById('order-form-modal');
+    if (modal) {
+        modal.remove();
+        document.body.style.overflow = 'auto';
+    }
+}
+
+// Обработка формы заказа
+function processOrderForm(event) {
+    event.preventDefault();
+    
+    // Собираем данные формы
+    const formData = {
+        name: document.getElementById('customer-name').value.trim(),
+        phone: document.getElementById('customer-phone').value.trim(),
+        city: document.getElementById('customer-city').value.trim(),
+        novaPoshta: document.getElementById('nova-poshta').value.trim(),
+        comment: document.getElementById('customer-comment').value.trim()
+    };
+    
+    // Валидация
+    if (!formData.name || !formData.phone || !formData.city || !formData.novaPoshta) {
+        showNotification(currentLanguage === 'uk' 
+            ? 'Будь ласка, заповніть всі обов\'язкові поля' 
+            : 'Пожалуйста, заполните все обязательные поля', 'error');
+        return;
+    }
+    
+    // Формируем окончательный текст заказа
+    let text = currentLanguage === 'uk' 
+        ? "🍇 ЗАМОВЛЕННЯ САДЖАНЦІВ ВИНОГРАДУ 🍇\n\n" 
+        : "🍇 ЗАКАЗ САЖЕНЦЕВ ВИНОГРАДА 🍇\n\n";
+    
+    let total = 0;
+    
+    cart.forEach(item => {
+        const itemTotal = item.price * item.quantity;
+        total += itemTotal;
+        text += `✅ ${item.name}\n`;
+        text += currentLanguage === 'uk' 
+            ? `   Кількість: ${item.quantity} шт.\n` 
+            : `   Количество: ${item.quantity} шт.\n`;
+        text += `   Ціна: ${item.price} грн × ${item.quantity} = ${itemTotal} грн\n\n`;
+    });
+    
+    text += currentLanguage === 'uk' 
+        ? `💰 Загальна сума: ${total} грн\n\n` 
+        : `💰 Общая сумма: ${total} грн\n\n`;
+    text += currentLanguage === 'uk' 
+        ? `👤 Ім'я: ${formData.name}\n` 
+        : `👤 Имя: ${formData.name}\n`;
+    text += currentLanguage === 'uk' 
+        ? `📞 Телефон: ${formData.phone}\n` 
+        : `📞 Телефон: ${formData.phone}\n`;
+    text += currentLanguage === 'uk' 
+        ? `📍 Місто: ${formData.city}\n` 
+        : `📍 Город: ${formData.city}\n`;
+    text += currentLanguage === 'uk' 
+        ? `📦 Відділення Нової Пошти: ${formData.novaPoshta}\n\n` 
+        : `📦 Отделение Новой Почты: ${formData.novaPoshta}\n`;
+    
+    if (formData.comment) {
+        text += currentLanguage === 'uk' 
+            ? `💬 Коментар: ${formData.comment}\n` 
+            : `💬 Комментарий: ${formData.comment}\n`;
+    }
+    
+    // Убрали подпись и ссылку на YouTube
+    
+    // Закрываем форму
+    closeOrderForm();
+    
+    // Копируем текст в буфер обмена
+    copyToClipboardAndOpenViber(text);
+}
+
+// Функция копирования и открытия Viber
+function copyToClipboardAndOpenViber(text) {
+    currentOrderText = text;
+    
+    // Копируем в буфер обмена
+    if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(() => {
+            showSuccessModal();
+        }).catch(err => {
+            fallbackCopyToClipboard(text);
+        });
+    } else {
+        fallbackCopyToClipboard(text);
+    }
+}
+
+// Показать окно успешного копирования
+function showSuccessModal() {
+    const successModal = document.createElement('div');
+    successModal.className = 'viber-modal';
+    successModal.id = 'success-modal';
+    
+    successModal.innerHTML = `
+        <div class="viber-modal-content" style="max-width: 450px; max-height: 70vh; overflow-y: auto;">
+            <div class="success-modal-content">
+                <button class="viber-modal-close" onclick="closeSuccessModal()">&times;</button>
+                
+                <div style="font-size: 60px; color: #4CAF50; margin-bottom: 20px;">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                
+                <h2 style="color: #4a7c59; margin-bottom: 15px;">
+                    <span class="lang" data-uk="Замовлення готове!" data-ru="Заказ готов!">Замовлення готове!</span>
+                </h2>
+                
+                <p style="margin-bottom: 25px; font-size: 16px; color: #666;">
+                    <span class="lang" data-uk="Текст замовлення скопійовано в буфер обміну." data-ru="Текст заказа скопирован в буфер обмена.">
+                        Текст замовлення скопійовано в буфер обміну.
+                    </span>
+                </p>
+                
+                <div style="background: #E8F5E9; padding: 15px; border-radius: 10px; margin-bottom: 25px; text-align: left;">
+                    <p style="margin: 0; font-weight: bold;">
+                        <i class="fas fa-lightbulb"></i> 
+                        <span class="lang" data-uk="Що робити далі?" data-ru="Что делать дальше?">Що робити далі?</span>
+                    </p>
+                    <ol style="margin: 10px 0 0 0; padding-left: 20px; font-size: 14px;">
+                        <li><span class="lang" data-uk="Натисніть кнопку нижче" data-ru="Нажмите кнопку ниже">Натисніть кнопку нижче</span></li>
+                        <li><span class="lang" data-uk="Відкриється Viber з чатом Геннадія" data-ru="Откроется Viber с чатом Геннадия">Відкриється Viber з чатом Геннадія</span></li>
+                        <li><span class="lang" data-uk="Натисніть і утримуйте поле для тексту" data-ru="Нажмите и удерживайте поле для текста">Натисніть і утримуйте поле для тексту</span></li>
+                        <li><span class="lang" data-uk="Виберіть 'Вставити' та відправте" data-ru="Выберите 'Вставить' и отправьте">Виберіть 'Вставити' та відправте</span></li>
+                    </ol>
+                </div>
+                
+                <button onclick="openViberWithText()" style="
+                    background: linear-gradient(135deg, #7360F2 0%, #8B7AF3 100%);
+                    color: white;
+                    padding: 16px 30px;
+                    border: none;
+                    border-radius: 25px;
+                    font-weight: bold;
+                    font-size: 18px;
+                    cursor: pointer;
+                    width: 100%;
+                    transition: all 0.3s ease;
+                    margin-bottom: 15px;
+                ">
+                    <i class="fab fa-viber"></i> 
+                    <span class="lang" data-uk="ВІДКРИТИ VIBER" data-ru="ОТКРЫТЬ VIBER">ВІДКРИТИ VIBER</span>
+                </button>
+                
+                <button onclick="closeSuccessModal()" style="
+                    background: transparent;
+                    color: #666;
+                    padding: 12px;
+                    border: 2px solid #ddd;
+                    border-radius: 25px;
+                    font-size: 16px;
+                    cursor: pointer;
+                    width: 100%;
+                    transition: all 0.3s ease;
+                ">
+                    <span class="lang" data-uk="Закрити" data-ru="Закрыть">Закрити</span>
+                </button>
+            </div>
+        </div>
+    `;
+    
+    document.body.appendChild(successModal);
+    document.body.style.overflow = 'hidden';
+    
+    // Показываем инструкцию через 1 секунду
+    setTimeout(() => {
+        const instructions = successModal.querySelector('div[style*="background: #E8F5E9"]');
+        if (instructions) {
+            instructions.style.display = 'block';
+        }
+    }, 1000);
+}
+
+// Закрыть окно успеха
+function closeSuccessModal() {
+    const modal = document.getElementById('success-modal');
+    if (modal) {
+        modal.remove();
+        document.body.style.overflow = 'auto';
+    }
+}
+
+// Открыть Viber с текстом
+function openViberWithText() {
+    closeSuccessModal();
+    
+    const phone = "+380683672422";
+    
+    // Для мобильных устройств используем правильный формат
+    if (/iPhone|iPad|iPod/.test(navigator.userAgent)) {
+        // Для iOS
+        window.location.href = `viber://chat?number=${encodeURIComponent(phone)}`;
+    } else if (/Android/.test(navigator.userAgent)) {
+        // Для Android
+        window.location.href = `viber://chat?number=${phone}`;
+    } else {
+        // Для других устройств
+        window.location.href = `viber://chat?number=${phone}`;
+    }
+    
+    // Резервный вариант через таймер
+    setTimeout(() => {
+        // Если Viber не открылся, показываем инструкцию
+        if (document.hasFocus()) {
+            const instructionText = currentLanguage === 'uk' 
+                ? 'Якщо Viber не відкрився автоматично:\n\n1. Відкрийте Viber вручну\n2. Знайдіть контакт "Геннадій" (068 367 24 22)\n3. Вставте текст замовлення:\n\n' + currentOrderText.substring(0, 200) + '...' 
+                : 'Если Viber не открылся автоматически:\n\n1. Откройте Viber вручную\n2. Найдите контакт "Геннадий" (068 367 24 22)\n3. Вставьте текст заказа:\n\n' + currentOrderText.substring(0, 200) + '...';
+            
+            alert(instructionText);
+        }
+    }, 1000);
+}
+
+// Fallback для копирования в буфер обмена
+function fallbackCopyToClipboard(text) {
+    const textArea = document.createElement("textarea");
+    textArea.value = text;
+    textArea.style.position = "fixed";
+    textArea.style.left = "-999999px";
+    textArea.style.top = "-999999px";
+    document.body.appendChild(textArea);
+    
+    try {
+        textArea.select();
+        textArea.setSelectionRange(0, 99999);
+        document.execCommand('copy');
+        showSuccessModal();
+    } catch (err) {
+        console.error('Помилка копіювання:', err);
+        showNotification(currentLanguage === 'uk' 
+            ? 'Не вдалося скопіювати текст. Спробуйте вручну.' 
+            : 'Не удалось скопировать текст. Попробуйте вручную.', 'error');
+        
+        // Показываем текст для ручного копирования
+        const manualCopyText = currentLanguage === 'uk' 
+            ? 'Скопіюйте текст замовлення:\n\n' + text + '\n\nПотім відкрийте Viber та вставте у чат з Геннадієм (068 367 24 22).' 
+            : 'Скопируйте текст заказа:\n\n' + text + '\n\nЗатем откройте Viber и вставьте в чат с Геннадием (068 367 24 22).';
+        
+        alert(manualCopyText);
+    }
+    
+    document.body.removeChild(textArea);
+}
+
+// Обработка закрытия по клику вне модального окна
+document.addEventListener('click', function(event) {
+    const orderModal = document.getElementById('order-form-modal');
+    const successModal = document.getElementById('success-modal');
+    const cartContainer = document.getElementById('cart-container');
+    const cartToggle = document.querySelector('.cart-toggle');
+    
+    if (orderModal && event.target === orderModal) {
+        closeOrderForm();
+    }
+    
+    if (successModal && event.target === successModal) {
+        closeSuccessModal();
+    }
+    
+    // Закрытие корзины при клике вне ее
+    if (cartContainer && !cartContainer.contains(event.target) && 
+        cartToggle && !cartToggle.contains(event.target)) {
+        cartVisible = false;
+        cartContainer.classList.remove('show');
+    }
+});
+
+// Закрытие по клавише ESC
+document.addEventListener('keydown', function(event) {
+    if (event.key === 'Escape') {
+        const orderModal = document.getElementById('order-form-modal');
+        const successModal = document.getElementById('success-modal');
+        
+        if (orderModal) closeOrderForm();
+        if (successModal) closeSuccessModal();
+        
+        // Также закрываем корзину
+        const cartContainer = document.getElementById('cart-container');
+        if (cartContainer) {
+            cartVisible = false;
+            cartContainer.classList.remove('show');
+        }
+    }
+});
+</script>
+</body>
+</html>
